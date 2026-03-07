@@ -3,7 +3,12 @@
 DIII uses JSON rule files to define which icons appear on which inventory items. Place your config files in:
 
 ```
-Data/SKSE/Plugins/DIII/*.json
+SKSE/Plugins/DIII/*.json
+```
+
+and your swf files in:
+```
+Interface/
 ```
 
 All `.json` files in this folder are loaded automatically on game startup. You can split rules across multiple files for organization.
@@ -16,7 +21,7 @@ All `.json` files in this folder are loaded automatically on game startup. You c
   "rules": [
     {
       "icon": {
-        "source": "DIII/myIcons.swf",
+        "source": "CustomFolderNameOptional/myIcons.swf",
         "label": "QuestItemIcon"
       },
       "match": {
