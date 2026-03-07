@@ -12,7 +12,7 @@ All `.json` files in this folder are loaded automatically on game startup. You c
 
 ```json
 {
-  "$schema": "./schema.json",
+  "$schema": "https://raw.githubusercontent.com/JerryYOJ/Dynamic-Inventory-Icon-Injector-SKSE/refs/heads/master/schema.json",
   "rules": [
     {
       "icon": {
