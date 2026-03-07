@@ -69,7 +69,7 @@ All conditions within a single rule use **AND** logic — every condition must p
 | `weight` | number / range | `{"max": 5.0}` | Item weight |
 
 **Supported `formType` values:**
-`Ammo`, `Armor`, `Book`, `Ingredient`, `Key`, `Light`, `MiscItem`, `Potion`, `Scroll`, `SoulGem`, `Weapon`
+`Ammo`, `Armor`, `Book`, `Ingredient`, `Key`, `MiscItem`, `Potion`, `Scroll`, `SoulGem`, `Weapon`
 
 ### Numbers and Ranges
 
@@ -119,18 +119,39 @@ The plugin name is resolved at runtime via the load order.
 
 **Weight classes:** `Light`, `Heavy`, `Clothing`
 
-**Common slot numbers:**
-| Slot | Body Part |
-|---|---|
-| 30 | Head |
-| 31 | Hair |
-| 32 | Body |
-| 33 | Hands |
-| 35 | Amulet |
-| 36 | Ring |
-| 37 | Feet |
-| 39 | Shield |
-| 42 | Circlet |
+**All slot numbers:**
+* 32 - Body
+* 31 - Hair
+* 33 - Hands
+* 34 - Forearms
+* 37 - Feet
+* 38 - Calves
+* 39 - Shield
+* 35 - Amulet
+* 36 - Ring
+* 41 - Long Hair
+* 43 - Ears
+* 30 - Head
+* 42 - Circlet
+* 40 - Tail
+* 44 - Unnamed
+* 45 - Unnamed
+* 46 - Unnamed
+* 47 - Unnamed
+* 48 - Unnamed
+* 49 - Unnamed
+* 50 - Decapitate Head
+* 51 - Decapitate
+* 52 - Unnamed
+* 53 - Unnamed
+* 54 - Unnamed
+* 55 - Unnamed
+* 56 - Unnamed
+* 57 - Unnamed
+* 58 - Unnamed
+* 59 - Unnamed
+* 60 - Unnamed
+* 61 - FX01
 
 ### Potion Fields
 
@@ -138,7 +159,7 @@ The plugin name is resolved at runtime via the load order.
 |---|---|---|
 | `potionType` | string | `"Poison"` |
 
-**Potion types:** `Food`, `Poison`, `Medicine`, `Drink`
+**Potion types:** `Food`, `Poison`, `Medicine`
 
 ### Soul Gem Fields
 
@@ -192,7 +213,7 @@ Matches items with an applied poison:
 
 ### Magic Effect
 
-Alias for `enchantment` — use for potions and scrolls where you want to match their inherent effects:
+use for potions and scrolls where you want to match their inherent effects:
 
 ```json
 "magicEffect": { "archetype": "ValueModifier", "primaryValue": "Health" }
@@ -356,5 +377,3 @@ Point your editor to the included schema for autocompletion and validation:
   "rules": [ ... ]
 }
 ```
-
-The schema file is located at `Data/SKSE/Plugins/DIII/schema.json`.
