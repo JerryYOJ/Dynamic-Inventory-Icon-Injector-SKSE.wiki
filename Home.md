@@ -32,7 +32,7 @@ All `.json` files in this folder are loaded automatically on game startup. You c
 }
 ```
 
-This shows the `QuestItemIcon` export from `DIII/myIcons.swf` on every quest item in the inventory.
+This shows the `QuestItemIcon` export from `Interface/CustomFolderNameOptional/myIcons.swf` on every quest item in the inventory.
 
 ---
 
